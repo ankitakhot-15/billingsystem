@@ -1,0 +1,6 @@
+{
+  "name": "SmartBill GST",
+  "description": "Smart GST Billing, Thermal Receipt POS, and Inventory Management System for Indian retail shops, sweet shops, grocery stores, and supermarkets powered by Firebase Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
